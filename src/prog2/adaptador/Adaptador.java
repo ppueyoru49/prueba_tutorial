@@ -12,6 +12,7 @@ import prog2.model.Client;
 import prog2.model.Comanda;
 import prog2.model.Dades;
 import prog2.vista.MercatException;
+//Comentario de prueba
 
 public class Adaptador {
     private Dades dades;
